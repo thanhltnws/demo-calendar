@@ -1,26 +1,60 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f4f5f9;
+  --foreground: #1a1d29;
+
+  --primary: #4338ca;
+  --primary-foreground: #ffffff;
+  --accent: #ef6c4d;
+  --accent-foreground: #ffffff;
+
+  --activity-football: #3538cd;
+  --activity-arts: #ef6c4d;
+  --activity-dance: #14b8a6;
+
+  --surface-border: #e7e8f0;
+  --surface-muted: #6b7280;
+  --tint-selected: #eef1fd;
+
+  --booking-track: #f3d9d3;
+  --booking-fill: #ef6c4d;
+  --booking-warning: #e5372e;
+
+  --holiday-bg: #fdf6e3;
+  --holiday-border: #f3e2ad;
+  --holiday-text: #8a6d1d;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+
+  --color-activity-football: var(--activity-football);
+  --color-activity-arts: var(--activity-arts);
+  --color-activity-dance: var(--activity-dance);
+
+  --color-surface-border: var(--surface-border);
+  --color-surface-muted: var(--surface-muted);
+  --color-tint-selected: var(--tint-selected);
+
+  --color-booking-track: var(--booking-track);
+  --color-booking-fill: var(--booking-fill);
+  --color-booking-warning: var(--booking-warning);
+
+  --color-holiday-bg: var(--holiday-bg);
+  --color-holiday-border: var(--holiday-border);
+  --color-holiday-text: var(--holiday-text);
+
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
 }
