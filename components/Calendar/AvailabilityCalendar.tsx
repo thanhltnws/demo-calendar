@@ -22,8 +22,7 @@ const localizer = dateFnsLocalizer({
   locales: { "en-US": enUS },
 });
 
-const MIN_TIME = new Date(1972, 0, 1, 8, 0, 0);
-const MAX_TIME = new Date(1972, 0, 1, 19, 0, 0);
+const SCROLL_TO_TIME = new Date(1972, 0, 1, 8, 0, 0);
 
 interface AvailabilityCalendarProps {
   view: CalendarViewMode;
@@ -48,8 +47,8 @@ export default function AvailabilityCalendar({
       onNavigate={onNavigate}
       view={view}
       views={["month", "week", "day"]}
-      min={MIN_TIME}
-      max={MAX_TIME}
+      scrollToTime={SCROLL_TO_TIME}
+      formats={{ timeGutterFormat: "HH:mm" }}
       selectable
       popup={false}
       onSelectSlot={(slotInfo) => onSelectDate(slotInfo.start)}
@@ -63,7 +62,7 @@ export default function AvailabilityCalendar({
         week: { header: CalendarColumnHeader },
         day: { header: CalendarColumnHeader },
       }}
-      className="availability-calendar h-140 sm:h-160 lg:h-180"
+      className="availability-calendar"
     />
   );
 }

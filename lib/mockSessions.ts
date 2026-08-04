@@ -8,9 +8,9 @@ interface SessionSeed {
   capacity: number;
 }
 
-const FOOTBALL = { time: "10:00 AM", capacity: 20 } as const;
-const ARTS = { time: "2:00 PM", capacity: 15 } as const;
-const DANCE = { time: "4:00 PM", capacity: 12 } as const;
+const FOOTBALL = { time: "10:00", capacity: 20 } as const;
+const ARTS = { time: "14:00", capacity: 15 } as const;
+const DANCE = { time: "16:00", capacity: 12 } as const;
 
 const SEEDS: SessionSeed[] = [
   { date: "2025-07-01", activityId: "arts", ...ARTS, booked: 12 },

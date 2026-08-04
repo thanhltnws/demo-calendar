@@ -4,7 +4,7 @@ import { getActivity } from "@/lib/activities";
 import { MOCK_SESSIONS } from "@/lib/mockSessions";
 
 function parseSessionStart(session: Session): Date {
-  return parse(`${session.date} ${session.time}`, "yyyy-MM-dd h:mm a", new Date());
+  return parse(`${session.date} ${session.time}`, "yyyy-MM-dd HH:mm", new Date());
 }
 
 function sessionToEvent(session: Session): CalendarEvent {

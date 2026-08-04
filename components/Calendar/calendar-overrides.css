@@ -1,5 +1,18 @@
 .availability-calendar {
   font-family: inherit;
+  height: 560px;
+}
+
+@media (min-width: 640px) {
+  .availability-calendar {
+    height: 640px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .availability-calendar {
+    height: 720px;
+  }
 }
 
 .availability-calendar .rbc-month-view {
@@ -80,6 +93,10 @@
   background: transparent;
 }
 
+.availability-calendar .rbc-allday-cell {
+  display: none;
+}
+
 .availability-calendar .rbc-time-view {
   border: 1px solid var(--surface-border);
   border-radius: 0.75rem;
@@ -88,6 +105,13 @@
 
 .availability-calendar .rbc-time-header.rbc-overflowing {
   border-right: 1px solid var(--surface-border);
+}
+
+.availability-calendar .rbc-time-header {
+  /* .rbc-time-content's scrollbar is hidden below (no reserved width),
+     so RBC's own scrollbar-width compensation on this element must be
+     cancelled or the header and day columns drift out of alignment. */
+  margin-right: 0 !important;
 }
 
 .availability-calendar .rbc-time-header > .rbc-row:first-child {
@@ -100,6 +124,11 @@
 
 .availability-calendar .rbc-time-content {
   border-top: 1px solid var(--surface-border);
+  scrollbar-width: none;
+}
+
+.availability-calendar .rbc-time-content::-webkit-scrollbar {
+  display: none;
 }
 
 .availability-calendar .rbc-time-content > * + * > * {
