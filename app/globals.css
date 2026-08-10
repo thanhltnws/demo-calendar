@@ -15,6 +15,7 @@
 
   --surface-border: #e7e8f0;
   --surface-muted: #6b7280;
+  --surface-subtle: #f5f1ec;
   --tint-selected: #eef1fd;
 
   --booking-track: #f3d9d3;
@@ -40,6 +41,7 @@
 
   --color-surface-border: var(--surface-border);
   --color-surface-muted: var(--surface-muted);
+  --color-surface-subtle: var(--surface-subtle);
   --color-tint-selected: var(--tint-selected);
 
   --color-booking-track: var(--booking-track);
